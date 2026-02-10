@@ -1,0 +1,309 @@
+/*
+    Theme Name: IAP26
+    Theme URI: http://www.iap26.com/
+    Description: IAP26 Custom Theme
+    Author: Bogdan Rosca
+    Author URI: http://www.iap26.com/
+    Version: 1.0
+    Text domain: iap26
+*/
+
+:root {
+    --primary-color: #FFD050; 
+    --secondary-color: #592EA9;
+    --tertiary-color: #F4F0F8;
+    --text-color: #6D6E76;
+    --dark-color: #232536;
+    --heading-color: #232536;
+    --button-color: var(--primary-color);
+    --button-color-hover: #EDC14A;
+    --link-color: var(--primary-color);
+    --border-color: #6D6E76;
+
+    --text-fs: 16px;
+    --text-lh: 28px;
+
+    --text-small-fs: 14px;
+    --text-small-lh: 20px;
+
+    --heading1-fs: 48px;
+    --heading2-fs: 36px;
+    --heading3-fs: 28px;
+    --heading4-fs: 24px;
+    --heading5-fs: 20px;
+    --heading6-fs: 16px;
+
+    --heading1-lh: 64px;
+    --heading2-lh: 48px;
+    --heading3-lh: 36px;
+    --heading4-lh: 32px;
+    --heading5-lh: 32px;
+    --heading6-lh: 24px;
+}
+
+
+body {
+    font-family: "Sen", sans-serif;
+    font-size: var(--text-fs);
+    line-height: var(--text-lh);
+    color: var(--text-color);
+}
+.h1, .h2, .h3, .h4, .h5, .h6,
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 800;
+    color: var(--heading-color);
+}
+.h1, h1 {
+    font-size: var(--heading1-fs);
+    line-height: var(--heading1-lh);
+}
+.h2, h2 {
+    font-size: var(--heading2-fs);
+    line-height: var(--heading2-lh);
+}
+.h3, h3 {
+    font-size: var(--heading3-fs);
+    line-height: var(--heading3-lh);
+}
+.h4, h4 {
+    font-size: var(--heading4-fs);
+    line-height: var(--heading4-lh);
+}
+.h4, h5 {
+    font-size: var(--heading5-fs);
+    line-height: var(--heading5-lh);
+}
+.h6, h6 {
+    font-size: var(--heading6-fs);
+    line-height: var(--heading6-lh);
+}
+
+.iap-container {
+    max-width:1280px;
+    margin:0 auto;
+    padding: 0 20px;
+}
+
+
+.header {
+    background-color: var(--dark-color);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.header-menu ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color:#fff;
+}
+.header-menu ul li.current-menu-item a,
+.header-menu ul li a:hover {
+    color: var(--link-color);
+}
+.header-menu ul li:last-of-type a {
+    display: inline-block;
+    background-color: #FFF;
+    padding: 16px 48px;
+    color:var(--dark-color);
+    font-weight: 700;
+    font-size: 18px;
+}
+.header-menu ul li:last-of-type a:hover {
+    background-color: var(--button-color-hover);
+}
+
+.iap-title {
+    font-size: var(--heading1-fs);
+    line-height: var(--heading1-lh);
+    color:var(--heading-color);
+    font-weight: 800;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    margin-block: 4rem;
+}
+.single-header {
+    /* padding: 8.125rem 0 4rem; */
+    padding-block: 8.125rem 4rem;
+}
+.single-main .iap-container,
+.single-header .iap-container {
+    max-width: 920px;
+}
+
+.iap-author-bio {
+    display: grid;
+    grid-template-areas: "avatar author";
+    grid-template-columns: 50px 1fr;
+    gap: 1rem;
+}
+.iap-author-avatar {
+    grid-area: avatar;
+}
+.iap-author-content {
+    grid-area: author;
+}
+.iap-author-avatar img {
+    border-radius: 50%;
+    margin-top: 5px;
+    width: 100%;
+    height: auto;
+}
+.iap-author-name {
+    font-weight: 700;
+    color: var( --secondary-color );
+}
+
+.iap-featured-image {
+    margin-bottom: 4rem;
+}
+
+
+.iap-post-content {
+    h1, h2, h3, h4, h5, h6 {
+        margin-block: 3rem 1rem;
+    }
+    p, ul, ol, figure {
+       margin-block: 1.5rem;
+    }
+}
+
+
+.archive-header {
+    background-color: var(--tertiary-color);
+    text-align: center;
+    padding: 5rem 2rem;
+    margin-bottom: 8rem;
+}
+.archive-header h1 {
+    font-size: 3.625rem;
+    line-height: 4rem;
+    font-weight: 800;
+}
+.archive-description {
+    max-width: 28.75rem;
+    margin: 0 auto;
+}
+
+
+.iap-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+.iap-articles.iap-articles--archive .iap-article {
+    grid-template-columns: 294px 1fr;
+}
+.iap-article {
+    display: grid;
+    grid-template-columns: 490px 1fr;
+    gap: 2rem;
+}
+
+.iap-article__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.iap-article__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.iap-article__cat {
+    text-transform: uppercase;
+    color:var(--secondary-color);
+    font-weight: 500;
+    margin-bottom: 1.25rem; /* 20 / 16 */
+}
+.iap-article__cat a:hover {
+    color:var(--link-color);
+}
+.iap-article__title {
+    margin-bottom: 1rem;
+}
+.iap-article__title a:hover {
+    color:var(--link-color);
+}
+
+.iap-category-title {
+    margin-bottom: 3rem;
+}
+
+.iap-category-list {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 2rem;
+}
+.iap-category-list .cat-item {
+    border:1px solid #6D6E76;
+    padding:30px 35px;
+}
+.iap-category-list .cat-item:hover {
+    background-color: var(--link-color);
+}
+
+.iap-pagination .wp-pagenavi {
+    margin-block: 2rem;
+    .pages {
+        display: none;
+    }
+    a, span {
+        font-size: 1rem;
+        padding: 5px;
+        line-height: 40px;
+        width:40px;
+        text-align: center;
+        display: inline-block;
+        padding: 0;
+    }
+    a:hover,
+    .current {
+        background-color: var(--link-color);
+        border-color:var(--link-color);
+        color:#232536;
+    }
+}
+
+.site-footer {
+    background-color: var(--dark-color);
+    padding:59px 0 56px;
+    color:#FFF;
+    margin-top: 8rem;
+}
+
+.site-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+.site-footer__menu ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.site-footer__menu ul li.current-menu-item a,
+.site-footer__menu ul li a:hover {
+    color: var(--link-color);
+}
+.site-footer__copyright {
+    opacity: 0.7;
+}
+.site-footer__social-media ul {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+.site-footer__social-media ul li a svg {
+    fill:#FFF;
+    opacity: 0.7;
+    transition: fill 500ms;
+}
