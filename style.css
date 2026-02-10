@@ -273,6 +273,10 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 
+.blabla {
+    display: none;
+}
+
 .site-footer {
     background-color: var(--dark-color);
     padding:59px 0 56px;
